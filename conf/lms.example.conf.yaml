@@ -1,0 +1,19 @@
+server:
+  mode: "dev"
+  http_port: 8080
+  jwt_secret: "lms"
+
+log:
+  mode: "standard"
+  out_log: "logs/lms.log"
+  zap_log: "logs/zap.log"
+
+database:
+  driver: "mysql"
+  dsn: "lms:lms_password@tcp(127.0.0.1:3306)/lms?charset=utf8mb4&parseTime=True&loc=Local"
+
+email:
+  host: "smtp.qq.com"
+  port: 465
+  email: "xxxxx@qq.com"
+  password: "xxxxxxxxxxxxxxxx"
